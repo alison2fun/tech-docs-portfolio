@@ -43,7 +43,10 @@ hide:
       <span class="doc-badge">AI Skills</span>
       <span class="doc-badge">Editorial Workflow</span>
     </div>
-    <a href="../draftroom/" class="project-card__cta">查看项目 →</a>
+    <div style="display:flex;flex-wrap:wrap;gap:.25rem 1rem">
+      <a href="../draftroom/" class="project-card__cta">查看项目 →</a>
+      <a href="../writing-skill-case/" class="project-card__cta">写作 Skill 改前改后对比 →</a>
+    </div>
   </div>
 </article>
 

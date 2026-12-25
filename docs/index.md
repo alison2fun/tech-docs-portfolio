@@ -57,7 +57,7 @@ hide:
     <span class="doc-badge">AI Skills</span>
     <span class="doc-badge">Editorial Workflow</span>
 
-    [进入项目](draftroom.md)　·　[在线体验](https://alison2fun.github.io/draftroom-site/)
+    [进入项目](draftroom.md)　·　[写作 Skill 改前改后对比](writing-skill-case.md)　·　[在线体验](https://alison2fun.github.io/draftroom-site/)
 
 - **02 技术理解｜OPT4001YMNEVM 开发者文档**
 
