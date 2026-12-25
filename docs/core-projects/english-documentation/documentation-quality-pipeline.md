@@ -9,10 +9,9 @@ description: A task-based English documentation set for the Vale and GitHub Acti
 
 `English technical writing` · `Task-based documentation` · `Vale` · `GitHub Actions`
 
-This English documentation set describes the workflow implemented and
-maintained in Project 03. Project 03 presents the design, implementation, and
-validation of the pipeline. This project shows how to explain that workflow to
-contributors and maintainers through task-based English documentation.
+The [Docs-as-Code project](../../01-automation.md) covers the design, implementation,
+and validation of the pipeline. This English documentation set walks contributors
+and maintainers through the same workflow, one task at a time.
 
 !!! info "Validation status"
 
