@@ -22,6 +22,15 @@
 | PRD 需求文档 | 查看功能需求、验收标准与非目标范围 | [点我跳转](https://alison2fun.github.io/tech-docs-portfolio/mini-programs/action/product/prd/) |
 | 迭代与计划 | 查看原型、文档重构和后续产品判断 | [点我跳转](https://alison2fun.github.io/tech-docs-portfolio/mini-programs/action/releases/prototype-iteration-record/) |
 
+### 内容协作｜Draftroom 内容团队工作台
+
+*写稿、检查旧文、准备发布，做到哪一步，就打开对应的工具和说明。*
+
+| 项目入口 | 一句话说明 | 传送门 |
+|---|---|---|
+| 项目介绍 | 为什么要把「同意修改」和「确认改好了」分开 | [查看项目](https://alison2fun.github.io/tech-docs-portfolio/draftroom/) |
+| 在线体验 | 用一篇月报教程试试按评论改稿，核对改前和改后 | [打开工作台](https://alison2fun.github.io/draftroom-site/#inspect) |
+
 ---
 
 ## 工具链
@@ -47,4 +56,4 @@
 
 ---
 
-*GitHub Pages 站点自动构建 · 最近更新：2026-04*
+*GitHub Pages 站点自动构建 · 最近更新：2026-12*

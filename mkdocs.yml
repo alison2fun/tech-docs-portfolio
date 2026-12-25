@@ -121,6 +121,7 @@ nav:
               - Configure Vale: core-projects/english-documentation/configure-vale.md
               - GitHub Actions: core-projects/english-documentation/github-actions.md
               - Troubleshooting: core-projects/english-documentation/troubleshooting.md
+      - 05 内容协作｜Draftroom 内容团队工作台: draftroom.md
       - 更多样本:
           - 光照测量 API 文档案例:
               - 项目概览: 03-api/index.md
