@@ -6,6 +6,7 @@ hide:
 <!-- 隐藏默认的页面标题 -->
 <style>
 .md-typeset h1 { display: none; }
+.home-portal .home-summary > span { display: block; text-wrap: balance; }
 .md-typeset .grid.cards.evidence-map > ul > li:first-child { grid-column: 1 / -1; }
 </style>
 
@@ -17,7 +18,12 @@ hide:
 
     <p class="home-tagline"><span>技术文档工程师</span><span>资料开发工程师</span><span>开发者文档方向</span></p>
 
-    <p class="home-summary">电子信息硕士，目前在找技术文档和资料开发相关工作。我把散落在规格书、产品流程和代码仓库里的信息，整理成读者能照着做、也能继续核对的文档。下面五个项目能看到我怎样查资料、安排阅读顺序、写步骤，以及和团队一起维护文档。</p>
+    <p class="home-summary">
+        <span>电子信息硕士，目前在找技术文档和资料开发相关工作。</span>
+        <span>我把规格书、代码和产品流程里的信息，整理成读者能照着做、也能核对结果的文档。</span>
+        <span>做编辑时，我搭建了内容团队工作台 <a href="draftroom/">Draftroom</a>，把写作、旧文检查和发布流程做成了一套 Skill。</span>
+        <span>改旧文时，AI 先在原文旁提建议，再按作者的回复改稿。作者可以逐条核对改动，不用从头比对两版全文。</span>
+    </p>
 
     <div class="home-meta" aria-label="核心证据与联系方式">
         <a href="draftroom/">内容工作台</a>
