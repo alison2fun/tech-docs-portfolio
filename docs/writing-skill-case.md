@@ -1,8 +1,6 @@
 ---
 title: 写作 Skill 实例｜为什么要多备几个元件？
 description: 从一篇 PCBA 帮助文档的改写，看我怎样设计读者入口、核对算例，并把编辑判断写进 Skill。
-hide:
-  - toc
 ---
 
 # 写作 Skill 实例｜为什么要多备几个元件？
