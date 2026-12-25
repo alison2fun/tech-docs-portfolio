@@ -8,8 +8,16 @@ hide:
 <div class="sample-directory-page">
   <p class="sample-directory-intro">以下页面按项目排列。</p>
 
+  <section class="sample-directory-section" aria-labelledby="draftroom">
+    <h2 id="draftroom">一　Draftroom 内容团队工作台</h2>
+    <ol class="sample-directory-list">
+      <li><a href="../../draftroom/">项目概览</a></li>
+      <li><a href="../../writing-skill-case/">写作 Skill 实例｜为什么要多备几个元件？（改前改后对比）</a></li>
+    </ol>
+  </section>
+
   <section class="sample-directory-section" aria-labelledby="hardware-documentation">
-    <h2 id="hardware-documentation">一　OPT4001YMNEVM 开发者文档重构</h2>
+    <h2 id="hardware-documentation">二　OPT4001YMNEVM 开发者文档重构</h2>
     <ol class="sample-directory-list">
       <li><a href="../../core-projects/hardware/">项目概览</a></li>
       <li><a href="../../02-hardware/">采集第一组环境光数据</a></li>
@@ -20,7 +28,7 @@ hide:
   </section>
 
   <section class="sample-directory-section" aria-labelledby="mini-program-documentation">
-    <h2 id="mini-program-documentation">二　小程序产品文档集</h2>
+    <h2 id="mini-program-documentation">三　小程序产品文档集</h2>
     <ol class="sample-directory-list">
       <li><a href="../../mini-programs/">三个小程序产品总览</a></li>
       <li><a href="../../mini-programs/action/">微步 ACTION 产品概览</a></li>
@@ -41,7 +49,7 @@ hide:
   </section>
 
   <section class="sample-directory-section" aria-labelledby="docs-quality-pipeline">
-    <h2 id="docs-quality-pipeline">三　文档质量检查自动化流水线</h2>
+    <h2 id="docs-quality-pipeline">四　文档质量检查自动化流水线</h2>
     <ol class="sample-directory-list">
       <li><a href="../../01-automation/">项目概览</a></li>
       <li><a href="../../install/">搭建本地文档质量检查环境</a></li>
@@ -54,7 +62,7 @@ hide:
   </section>
 
   <section class="sample-directory-section" aria-labelledby="english-documentation">
-    <h2 id="english-documentation">四　English documentation</h2>
+    <h2 id="english-documentation">五　English documentation</h2>
     <ol class="sample-directory-list">
       <li><a href="../../core-projects/english-documentation/">English work overview</a></li>
       <li><a href="../../core-projects/english-documentation/github-rest-api/quickstart/">Get repository details with the GitHub REST API</a></li>
@@ -68,7 +76,7 @@ hide:
   </section>
 
   <section class="sample-directory-section" aria-labelledby="other-samples">
-    <h2 id="other-samples">五　其他样稿</h2>
+    <h2 id="other-samples">六　其他样稿</h2>
     <ol class="sample-directory-list">
       <li><a href="../../03-api/">光照测量 API 文档案例</a></li>
       <li><a href="../../03-api/usage-guide/">获取设备最新光照数据</a></li>

@@ -54,6 +54,7 @@ hide:
           </span>
         </summary>
         <ol class="sample-task-items">
+          <li><a href="../writing-skill-case/">用写作 Skill 重写帮助文档（改前改后对比）</a></li>
           <li><a href="../01-automation/">文档质量检查自动化流水线</a></li>
           <li><a href="../style-guide/">技术文档写作风格指南</a></li>
           <li><a href="../github-actions-workflow/">GitHub Actions 文档检查流程</a></li>
