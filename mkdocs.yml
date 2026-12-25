@@ -76,7 +76,9 @@ nav:
 
   - 核心作品:
       - 作品总览: portfolio.md
-      - 01 内容协作｜Draftroom 内容团队工作台: draftroom.md
+      - 01 内容协作｜Draftroom 内容团队工作台:
+          - 项目概览: draftroom.md
+          - 写作 Skill 实例｜改前改后对比: writing-skill-case.md
       - 02 技术理解｜OPT4001YMNEVM 开发者文档:
           - 项目概览: core-projects/hardware/index.md
           - Quick Start：首次采集: 02-hardware.md
