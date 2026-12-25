@@ -4,7 +4,10 @@ hide:
   - toc
 ---
 <!-- 隐藏默认的页面标题 -->
-<style>.md-typeset h1 { display: none; }</style>
+<style>
+.md-typeset h1 { display: none; }
+.md-typeset .grid.cards.evidence-map > ul > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+</style>
 
 <div class="home-portal">
 
@@ -14,13 +17,14 @@ hide:
 
     <p class="home-tagline"><span>技术文档工程师</span><span>资料开发工程师</span><span>开发者文档方向</span></p>
 
-    <p class="home-summary">电子信息硕士，目前在找技术文档和资料开发相关工作。我把散落在规格书、产品流程和代码仓库里的信息，整理成读者能照着做、也能继续核对的文档。下面四个项目能看到我怎样查资料、安排阅读顺序和写步骤。</p>
+    <p class="home-summary">电子信息硕士，目前在找技术文档和资料开发相关工作。我把散落在规格书、产品流程和代码仓库里的信息，整理成读者能照着做、也能继续核对的文档。下面五个项目能看到我怎样查资料、安排阅读顺序、写步骤，以及和团队一起维护文档。</p>
 
     <div class="home-meta" aria-label="核心证据与联系方式">
         <a href="core-projects/hardware/">硬件开发者文档</a>
         <a href="mini-programs/">小程序产品文档</a>
         <a href="01-automation/">文档工程</a>
         <a href="core-projects/english-documentation/">English docs</a>
+        <a href="draftroom/">内容工作台</a>
         <a href="mailto:lzwof@foxmail.com">lzwof@foxmail.com</a>
     </div>
 
@@ -35,7 +39,7 @@ hide:
 
 </div>
 
-## 四个核心项目
+## 五个核心项目
 
 <div class="grid cards evidence-map" markdown>
 
@@ -79,6 +83,16 @@ hide:
 
     [View project](core-projects/english-documentation/index.md)
 
+- **05 内容协作｜Draftroom 内容团队工作台**
+
+    我把写稿、审核和发布需要的规范、示例和提示词放到了一个页面里。拿一篇旧文试试，看看作者怎样逐条回应建议、核对改动，再确认解决。
+
+    <span class="doc-badge">Content Operations</span>
+    <span class="doc-badge">AI Skills</span>
+    <span class="doc-badge">Editorial Workflow</span>
+
+    [进入项目](draftroom.md)　·　[在线体验](https://alison2fun.github.io/draftroom-site/)
+
 </div>
 
 ## 你可以从哪里开始
@@ -87,6 +101,7 @@ hide:
 - **想看我怎样围绕用户任务写文档**，从[小程序产品文档集](mini-programs.md)开始
 - **想看文档怎样进入检查和发布流程**，从[文档质量自动化流水线](01-automation.md)开始
 - **想看英文技术写作**，从 [English documentation](core-projects/english-documentation/index.md)开始
+- **想看我怎样把编辑流程做成工具**，从 [Draftroom 内容团队工作台](draftroom.md)开始
 
 ## 项目做完以后
 
