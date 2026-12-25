@@ -76,13 +76,14 @@ nav:
 
   - 核心作品:
       - 作品总览: portfolio.md
-      - 01 技术理解｜OPT4001YMNEVM 开发者文档:
+      - 01 内容协作｜Draftroom 内容团队工作台: draftroom.md
+      - 02 技术理解｜OPT4001YMNEVM 开发者文档:
           - 项目概览: core-projects/hardware/index.md
           - Quick Start：首次采集: 02-hardware.md
           - 理解评估系统: core-projects/hardware/information-architecture.md
           - 配置与数据读取: core-projects/hardware/configure-and-read-lux.md
           - 故障排查: core-projects/hardware/troubleshooting.md
-      - 02 用户路径｜小程序产品文档集:
+      - 03 用户路径｜小程序产品文档集:
           - 项目总览: mini-programs.md
           - 微步 ACTION：AI 任务拆解:
               - 产品概览: mini-programs/action/index.md
@@ -102,7 +103,7 @@ nav:
                   - 产品路线图: mini-programs/action/releases/roadmap.md
           - PopDots：波点拼贴图片生成器: dot-collage.md
           - 照片换底色小程序: photo-background.md
-      - 03 文档工程｜文档质量自动化流水线:
+      - 04 文档工程｜文档质量自动化流水线:
           - 项目概览: 01-automation.md
           - 验证结果: core-projects/docs-engineering/validation-results.md
           - 快速开始: install.md
@@ -110,7 +111,7 @@ nav:
           - GitHub Actions 工作流: github-actions-workflow.md
           - 故障排查: troubleshooting.md
           - 更新记录: changelog.md
-      - 04 English Documentation｜English works:
+      - 05 English Documentation｜English works:
           - English work overview: core-projects/english-documentation/index.md
           - GitHub REST API documentation:
               - Get repository details with the GitHub REST API: core-projects/english-documentation/github-rest-api/quickstart.md
@@ -121,7 +122,6 @@ nav:
               - Configure Vale: core-projects/english-documentation/configure-vale.md
               - GitHub Actions: core-projects/english-documentation/github-actions.md
               - Troubleshooting: core-projects/english-documentation/troubleshooting.md
-      - 05 内容协作｜Draftroom 内容团队工作台: draftroom.md
       - 更多样本:
           - 光照测量 API 文档案例:
               - 项目概览: 03-api/index.md
